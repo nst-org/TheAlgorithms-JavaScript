@@ -40,4 +40,8 @@ describe('LocalMaximumPoint tests', () => {
     const Array = [10, 3, 11, 5, 6, 9, 2, 7, 12, 1, 10]
     expect(NumberOfLocalMaximumPoints(Array)).toEqual(5)
   })
+  it('supports negative numbers and decimals', () => {
+    const array = [-5, -1.5, -3, 0, 2.5, 1.5]
+    expect(NumberOfLocalMaximumPoints(array)).toEqual(2)
+  })
 })
