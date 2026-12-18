@@ -3,6 +3,7 @@ import { FindMinIterator } from '../FindMinIterator'
 describe('FindMinIterator', () => {
   test('given empty array then min is undefined', () => {
     expect(FindMinIterator([])).toBeUndefined()
+    expect(FindMinIterator([], (_x) => _x.price)).toBeUndefined()
   })
 
   test('given single value array then min is found', () => {
@@ -24,6 +25,7 @@ describe('FindMinIterator', () => {
   test('given empty generator then min is undefined', () => {
     const src = function* () {}
     expect(FindMinIterator(src())).toBeUndefined()
+    expect(FindMinIterator(src(), (_x) => _x.length)).toBeUndefined()
   })
 
   test('given generator then min is found', () => {
