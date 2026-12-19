@@ -16,7 +16,7 @@
  *
  * @author ddaniel27
  */
-import { isLeapYear } from '../Maths/LeapYear'
+import { isLeapYear } from '../Maths/LeapYear.js'
 
 function problem19() {
   let sundaysCount = 0 // Count of Sundays
