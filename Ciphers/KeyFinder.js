@@ -1,7 +1,13 @@
 /**
- * Find and retrieve the encryption key automatically.
+ * Find and retrieve the Caesar cipher decoding key automatically by testing
+ * forward shifts from 0 to 25 and returning the first shift that produces a
+ * common English word from `wordBank` (for example, text shifted by +3 decodes
+ * with key 23).
  * @param {string} str - The input encrypted string.
- * @returns {number} - The encryption key found, or 0 if not found.
+ * @returns {number} - The decoding shift key found, or 0 if not found.
+ * @example
+ * keyFinder('Wkh txlfn eurzq ira') // 23 ('The quick brown fox')
+ * keyFinder('test') // 0
  */
 function keyFinder(str) {
   // str is used to get the input of encrypted string
