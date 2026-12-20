@@ -10,13 +10,17 @@
  */
 
 /**
- * Function to find total divisibles in given range
+ * Counts multiples of `divider` in the inclusive range from `num1` to `num2`.
  *
  * @param {number} num1
  * @param {number} num2
  * @param {number} divider
  *
  * @returns {number} count of total number of divisibles
+ *
+ * @example
+ * // Multiples of 6 in [1, 20] are 6, 12, and 18.
+ * countNumbersDivisible(1, 20, 6) // returns 3
  */
 const countNumbersDivisible = (num1, num2, divider) => {
   if (
