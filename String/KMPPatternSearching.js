@@ -30,7 +30,7 @@ const KMPSearch = (text, pattern) => {
     return [] // no results
   }
 
-  // lps[i] = length of proper prefix of pattern[0]...pattern[i-1]
+  // lps[i] = length of longest proper prefix of pattern[0]...pattern[i]
   //          which is also proper suffix of it
   const lps = computeLPS(pattern)
   const result = []
