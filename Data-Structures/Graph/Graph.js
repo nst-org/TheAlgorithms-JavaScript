@@ -1,16 +1,33 @@
+/**
+ * Undirected Graph implemented using an adjacency list map.
+ */
 class Graph {
   constructor() {
     this.adjacencyMap = {}
   }
 
+  /**
+   * Adds a new vertex to the graph with an empty adjacency list.
+   * @param {*} vertex The vertex to add.
+   */
   addVertex(vertex) {
     this.adjacencyMap[vertex] = []
   }
 
+  /**
+   * Checks whether a vertex exists in the graph.
+   * @param {*} vertex The vertex to look up.
+   * @returns {boolean} True if the vertex exists, otherwise false.
+   */
   containsVertex(vertex) {
     return typeof this.adjacencyMap[vertex] !== 'undefined'
   }
 
+  /**
+   * Adds an undirected edge between two existing vertices.
+   * @param {*} vertex1 The first vertex.
+   * @param {*} vertex2 The second vertex.
+   */
   addEdge(vertex1, vertex2) {
     if (this.containsVertex(vertex1) && this.containsVertex(vertex2)) {
       this.adjacencyMap[vertex1].push(vertex2)
@@ -18,6 +35,10 @@ class Graph {
     }
   }
 
+  /**
+   * Outputs each vertex followed by its adjacent vertices.
+   * @param {Function} [output=console.log] Callback that receives each formatted line.
+   */
   printGraph(output = (value) => console.log(value)) {
     const keys = Object.keys(this.adjacencyMap)
     for (const i of keys) {
