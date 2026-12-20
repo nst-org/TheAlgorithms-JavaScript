@@ -1,7 +1,8 @@
+
 /*
 Longest Collatz sequence
 
-The following iterative sequence is defined for the set of positive integers:
+The following sequence is defined for the set of positive integers:
 
 n → n/2 (n is even)
 n → 3n + 1 (n is odd)
@@ -32,6 +33,12 @@ const getCollatzSequenceLength = (num, seqLength) => {
 }
 
 export const findLongestCollatzSequence = (limit = 1000000) => {
+  if (!Number.isInteger(limit) || limit < 2) {
+    throw new RangeError(
+      'Limit must be an integer greater than or equal to 2'
+    )
+  }
+
   let startingPointForLargestSequence = 1
   let largestSequenceLength = 1
   for (let i = 2; i < limit; i++) {
