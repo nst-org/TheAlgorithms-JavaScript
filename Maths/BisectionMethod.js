@@ -41,6 +41,7 @@ const findRoot = (a, b, func, numberOfIterations) => {
 
   // Find the products of f(m) and f(a), f(b)
   const fm = func(m)
+  if (fm === 0) return m
   const prod1 = fm * func(a)
   const prod2 = fm * func(b)
 
