@@ -1,3 +1,4 @@
+
 class GraphUnweightedUndirectedAdjacencyList {
   // Unweighted Undirected Graph class
   constructor() {
@@ -62,3 +63,10 @@ export { GraphUnweightedUndirectedAdjacencyList }
 // graph.addEdge(3, 4) // Component 2
 // graph.addEdge(3, 5) // Component 2
 // const components = graph.connectedComponents()
+// console.log(components)
+//
+// Expected output:
+// ['1', '3']
+//
+// Each string represents one representative node from a
+// separate connected component.
